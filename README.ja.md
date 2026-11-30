@@ -225,7 +225,6 @@ CommandHは、[Senternet](https://www.senter.net/?utm_source=github&utm_medium=r
 - **[StockCar](https://www.stockcar.app/?utm_source=github&utm_medium=readme&utm_campaign=commandh&utm_content=other-projects)**: 市場ではなく、あなたのポートフォリオのポッドキャスト。
 - **[Orgabot](https://www.orga.bot/?utm_source=github&utm_medium=readme&utm_campaign=commandh&utm_content=other-projects)**: エージェントだけでなく、仕事そのものを束ねる。
 - **[BeeReady](https://www.beeready.buzz/?utm_source=github&utm_medium=readme&utm_campaign=commandh&utm_content=other-projects)**: 命を救う技術を、一試合ずつ。
-- **[SeedMatrix](https://www.seedmatrix.com/?utm_source=github&utm_medium=readme&utm_campaign=commandh&utm_content=other-projects)**: すべての品種、すべての試験を、ひとつの明快な比較に。
 
 ## ライセンス
 

@@ -225,7 +225,6 @@ CommandH는 [Senternet](https://www.senter.net/?utm_source=github&utm_medium=rea
 - **[StockCar](https://www.stockcar.app/?utm_source=github&utm_medium=readme&utm_campaign=commandh&utm_content=other-projects)**: 시장이 아닌, 내 포트폴리오의 팟캐스트.
 - **[Orgabot](https://www.orga.bot/?utm_source=github&utm_medium=readme&utm_campaign=commandh&utm_content=other-projects)**: 에이전트만이 아니라 일 전체를 조율하세요.
 - **[BeeReady](https://www.beeready.buzz/?utm_source=github&utm_medium=readme&utm_campaign=commandh&utm_content=other-projects)**: 생명을 구하는 기술, 한 경기씩.
-- **[SeedMatrix](https://www.seedmatrix.com/?utm_source=github&utm_medium=readme&utm_campaign=commandh&utm_content=other-projects)**: 모든 품종, 모든 시험, 하나의 명확한 비교.
 
 ## 라이선스
 

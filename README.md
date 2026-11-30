@@ -249,7 +249,6 @@ CommandH is one of several products [Matt Senter](https://www.mattsenter.com/?ut
 - **[StockCar](https://www.stockcar.app/?utm_source=github&utm_medium=readme&utm_campaign=commandh&utm_content=other-projects)**: A podcast of your portfolio, not the market.
 - **[Orgabot](https://www.orga.bot/?utm_source=github&utm_medium=readme&utm_campaign=commandh&utm_content=other-projects)**: Orchestrate the work, not just the agents.
 - **[BeeReady](https://www.beeready.buzz/?utm_source=github&utm_medium=readme&utm_campaign=commandh&utm_content=other-projects)**: Lifesaving skills, one game at a time.
-- **[SeedMatrix](https://www.seedmatrix.com/?utm_source=github&utm_medium=readme&utm_campaign=commandh&utm_content=other-projects)**: Every variety, every trial, one clear comparison.
 
 ## License
 

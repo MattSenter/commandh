@@ -49,9 +49,6 @@ struct OtherProjectsView: View {
         Project(name: "BeeReady",
                 summary: String(localized: "Lifesaving skills, one game at a time."),
                 url: "https://www.beeready.buzz", image: "beeready"),
-        Project(name: "SeedMatrix",
-                summary: String(localized: "Every variety, every trial, one clear comparison."),
-                url: "https://www.seedmatrix.com", image: "seedmatrix"),
     ]
 
     private let columns = [GridItem(.flexible(), spacing: 14),

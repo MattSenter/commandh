@@ -230,9 +230,6 @@
 /* One-line summary of BeeReady, another product by the same developer. Use mattsenter.com's translation of its tagline. */
 "Lifesaving skills, one game at a time." = "Des gestes qui sauvent, un match à la fois.";
 
-/* One-line summary of SeedMatrix, another product by the same developer. Use mattsenter.com's translation of its tagline. */
-"Every variety, every trial, one clear comparison." = "Chaque variété, chaque essai, une comparaison claire.";
-
 /* Spoken by VoiceOver only, in CommandH's invisible stand-in window after the last app hides. Cmd+Tab is the key combination. */
 "CommandH stands in here so the last app can hide. Press Cmd+Tab to switch apps." = "CommandH prend le relais ici pour que la dernière app puisse être masquée. Appuyez sur Cmd+Tab pour changer d’app.";
 

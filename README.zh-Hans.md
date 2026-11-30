@@ -225,7 +225,6 @@ CommandH 是 [Senternet](https://www.senter.net/?utm_source=github&utm_medium=re
 - **[StockCar](https://www.stockcar.app/?utm_source=github&utm_medium=readme&utm_campaign=commandh&utm_content=other-projects)**：一档关于你持仓的播客，而不是关于大盘。
 - **[Orgabot](https://www.orga.bot/?utm_source=github&utm_medium=readme&utm_campaign=commandh&utm_content=other-projects)**：编排的是工作，而不只是智能体。
 - **[BeeReady](https://www.beeready.buzz/?utm_source=github&utm_medium=readme&utm_campaign=commandh&utm_content=other-projects)**：救命的本事，一场比赛一场比赛地教。
-- **[SeedMatrix](https://www.seedmatrix.com/?utm_source=github&utm_medium=readme&utm_campaign=commandh&utm_content=other-projects)**：每个品种、每次试验，一份清晰的对比。
 
 ## 许可证
 
