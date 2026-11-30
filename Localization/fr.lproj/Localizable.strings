@@ -6,9 +6,10 @@
   and String(localized:) look them up in Bundle.main. %@ is a string argument.
 
   Do not translate: CommandH, Matt Senter, Senternet, Senternet LLC, other app
-  names (Despacer, Weatherling, Burly, Comoji, Premail, Highwire, StockCar,
-  Orgabot, BeeReady, SeedMatrix), Claude Code, Codex, Slack, :emoji:, Cmd+H,
-  Cmd+Tab, or keyboard glyphs such as ⌘. Never use an em dash in a translation.
+  names (Despacer, Rashguard, Weatherling, Burly, Comoji, Premail, Highwire,
+  StockCar, Orgabot, BeeReady, SeedMatrix), Claude Code, Codex, Reddit, Slack,
+  :emoji:, Cmd+H, Cmd+Tab, or keyboard glyphs such as ⌘. Never use an em dash
+  in a translation.
 
   When a string names a macOS feature or place (Dock, menu bar, Show Desktop,
   Applications folder, login), use Apple's official localized name for it.
@@ -216,6 +217,9 @@
 
 /* One-line summary of Highwire, another product by the same developer. Use mattsenter.com's translation of its tagline. */
 "See beyond the headlines." = "Voir au-delà des titres.";
+
+/* One-line summary of Rashguard, a Chrome extension by the same developer. Keep Reddit exactly as written. */
+"Know before you post: your Reddit activity and a community’s rules, side by side." = "Sachez avant de publier : votre activité Reddit et les règles d’une communauté, côte à côte.";
 
 /* One-line summary of StockCar, another app by the same developer. Use mattsenter.com's translation of its tagline. */
 "A podcast of your portfolio, not the market." = "Un podcast de votre portefeuille, pas du marché.";

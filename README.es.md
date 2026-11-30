@@ -218,6 +218,7 @@ CommandH es uno de varios productos que [Matt Senter](https://www.mattsenter.com
 - **[Comoji](https://www.comoji.io/?utm_source=github&utm_medium=readme&utm_campaign=commandh&utm_content=other-projects)**: Autocompletado de :emoji: al estilo de Slack, en todo tu Mac.
 - **[Premail](https://www.premail.pro/?utm_source=github&utm_medium=readme&utm_campaign=commandh&utm_content=other-projects)**: Tu bandeja de entrada, defendida.
 - **[Highwire](https://www.highwire.news/?utm_source=github&utm_medium=readme&utm_campaign=commandh&utm_content=other-projects)**: Ver más allá de los titulares.
+- **[Rashguard](https://www.rashguard.app/?utm_source=github&utm_medium=readme&utm_campaign=commandh&utm_content=other-projects)**: Infórmate antes de publicar: tu actividad en Reddit y las reglas de una comunidad, lado a lado.
 - **[StockCar](https://www.stockcar.app/?utm_source=github&utm_medium=readme&utm_campaign=commandh&utm_content=other-projects)**: Un pódcast de tu cartera, no del mercado.
 - **[Orgabot](https://www.orga.bot/?utm_source=github&utm_medium=readme&utm_campaign=commandh&utm_content=other-projects)**: Orquestar el trabajo, no solo a los agentes.
 - **[BeeReady](https://www.beeready.buzz/?utm_source=github&utm_medium=readme&utm_campaign=commandh&utm_content=other-projects)**: Habilidades que salvan vidas, un partido cada vez.

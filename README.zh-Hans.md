@@ -221,6 +221,7 @@ CommandH 是 [Senternet](https://www.senter.net/?utm_source=github&utm_medium=re
 - **[Comoji](https://www.comoji.io/?utm_source=github&utm_medium=readme&utm_campaign=commandh&utm_content=other-projects)**：Slack 风格的 :emoji: 自动补全，用在整台 Mac 上。
 - **[Premail](https://www.premail.pro/?utm_source=github&utm_medium=readme&utm_campaign=commandh&utm_content=other-projects)**：守住你的收件箱。
 - **[Highwire](https://www.highwire.news/?utm_source=github&utm_medium=readme&utm_campaign=commandh&utm_content=other-projects)**：看穿标题之外。
+- **[Rashguard](https://www.rashguard.app/?utm_source=github&utm_medium=readme&utm_campaign=commandh&utm_content=other-projects)**：发帖之前先了解：并排查看你的 Reddit 动态和社区规则。
 - **[StockCar](https://www.stockcar.app/?utm_source=github&utm_medium=readme&utm_campaign=commandh&utm_content=other-projects)**：一档关于你持仓的播客，而不是关于大盘。
 - **[Orgabot](https://www.orga.bot/?utm_source=github&utm_medium=readme&utm_campaign=commandh&utm_content=other-projects)**：编排的是工作，而不只是智能体。
 - **[BeeReady](https://www.beeready.buzz/?utm_source=github&utm_medium=readme&utm_campaign=commandh&utm_content=other-projects)**：救命的本事，一场比赛一场比赛地教。
