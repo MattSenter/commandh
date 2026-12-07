@@ -112,6 +112,15 @@ final class AppDelegate: NSObject, NSApplicationDelegate, NSWindowDelegate, NSMe
     /// Focus moved from CommandH to another regular app, but CommandH has not
     /// resigned active yet.
     private var reorderPending = false
+    /// Apps whose windows a Space switch took off screen: Finder and Spotify on
+    /// the desktop while a fullscreen app has its own Space, say. The window
+    /// list only covers the current Space, so without this they look invisible
+    /// and CommandH stands in next to them.
+    private var appsOnOtherSpaces: Set<pid_t> = []
+    /// Window owners from the last two updates. The update for an activation can
+    /// run after the Space switch it caused, so the one before it still has the
+    /// apps the switch left behind.
+    private var recentWindowOwners: [Set<pid_t>] = []
 
     private let defaults = UserDefaults.standard
 
@@ -151,6 +160,7 @@ final class AppDelegate: NSObject, NSApplicationDelegate, NSWindowDelegate, NSMe
             center.addObserver(self, selector: #selector(update), name: name, object: nil)
         }
         center.addObserver(self, selector: #selector(otherAppActivated), name: NSWorkspace.didActivateApplicationNotification, object: nil)
+        center.addObserver(self, selector: #selector(activeSpaceChanged), name: NSWorkspace.activeSpaceDidChangeNotification, object: nil)
         NotificationCenter.default.addObserver(self, selector: #selector(didResignActive), name: NSApplication.didResignActiveNotification, object: nil)
         // The settings window and the menu both write to UserDefaults.
         NotificationCenter.default.addObserver(self, selector: #selector(settingsChanged), name: UserDefaults.didChangeNotification, object: nil)
@@ -203,9 +213,10 @@ final class AppDelegate: NSObject, NSApplicationDelegate, NSWindowDelegate, NSMe
     /// icon, like premail) still counts for macOS's rule, but it can't take focus
     /// after a hide: macOS hands focus to Finder or another hidden app instead and
     /// unhides it. So it must not keep CommandH from standing in.
-    private var visibleOtherApps: [NSRunningApplication] {
+    ///
+    /// Apps with windows on another Space count too (see appsOnOtherSpaces).
+    private func visibleOtherApps(withWindows: Set<pid_t>) -> [NSRunningApplication] {
         let me = ProcessInfo.processInfo.processIdentifier
-        let withWindows = Self.pidsWithOnScreenWindows()
         return NSWorkspace.shared.runningApplications.filter {
             $0.activationPolicy == .regular && !$0.isHidden && !$0.isTerminated && $0.processIdentifier != me
                 && withWindows.contains($0.processIdentifier)
@@ -222,8 +233,34 @@ final class AppDelegate: NSObject, NSApplicationDelegate, NSWindowDelegate, NSMe
         })
     }
 
+    /// Owners of normal windows anywhere: on screen, on another Space,
+    /// minimized or ordered out.
+    private static func pidsWithAnyWindow() -> Set<pid_t> {
+        guard let list = CGWindowListCopyWindowInfo([.optionAll, .excludeDesktopElements], kCGNullWindowID) as? [[CFString: Any]] else { return [] }
+        return Set(list.compactMap { info in
+            guard info[kCGWindowLayer] as? Int == 0 else { return nil }
+            return (info[kCGWindowOwnerPID] as? Int).map(pid_t.init)
+        })
+    }
+
+    /// The apps that had windows on screen and no longer do were left on the
+    /// Space just switched away from. Arriving on their Space puts them back on
+    /// screen, and update() takes them out of the set again.
+    @objc private func activeSpaceChanged() {
+        let left = recentWindowOwners.reduce(into: Set<pid_t>()) { $0.formUnion($1) }
+        appsOnOtherSpaces.formUnion(left.subtracting(Self.pidsWithOnScreenWindows()))
+        update()
+    }
+
     @objc private func update() {
-        let visible = visibleOtherApps
+        let onScreen = Self.pidsWithOnScreenWindows()
+        recentWindowOwners = (recentWindowOwners + [onScreen]).suffix(2)
+        appsOnOtherSpaces.subtract(onScreen)
+        // Quit apps, and apps whose last window closed while on another Space.
+        if !appsOnOtherSpaces.isEmpty {
+            appsOnOtherSpaces.formIntersection(Self.pidsWithAnyWindow())
+        }
+        let visible = visibleOtherApps(withWindows: onScreen.union(appsOnOtherSpaces))
 
         // Hide the App: stand in as a visible regular app while at most one other
         // app is visible. Staying regular after the last app is hidden matters:

@@ -1,8 +1,4 @@
-Nouveau : certaines apps n’ont pas de commande Masquer, et Commande + H n’y a donc jamais fonctionné. Ajoutez-les sous Masquage dans les Réglages, et CommandH les masque pour vous.
-
-Nouveau aussi : les liens Noter CommandH et Partager CommandH en bas de la barre latérale des Réglages.
-
-Corrigé : Ouvrir avec la session affiche désormais le même état dans le menu de la barre des menus et dans les Réglages.
+Corrigé : lorsqu’une app est en plein écran, CommandH n’apparaît plus dans le Dock ni dans Command-Tab tant que d’autres apps restent ouvertes sur le bureau.
 
 Love,
 -Matt

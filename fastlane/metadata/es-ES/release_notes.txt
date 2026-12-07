@@ -1,8 +1,4 @@
-Novedad: algunas apps no tienen el comando Ocultar, así que Command-H nunca funcionó en ellas. Añádelas en Ocultación, dentro de Ajustes, y CommandH las oculta por ti.
-
-También nuevo: los enlaces Valorar CommandH y Compartir CommandH al final de la barra lateral de Ajustes.
-
-Corregido: Abrir al iniciar sesión ahora muestra lo mismo en el menú de la barra de menús y en Ajustes.
+Corregido: con una app a pantalla completa, CommandH ya no aparece en el Dock ni en Command-Tab mientras haya otras apps abiertas en el escritorio.
 
 Love,
 -Matt
