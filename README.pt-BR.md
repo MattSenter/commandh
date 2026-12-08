@@ -132,7 +132,7 @@ Enquanto a janela Ajustes do CommandH estiver na frente:
 Verifique se o CommandH está em execução (abra-o pela pasta Aplicativos) e se **Ativado** está ligado. Se você usa **Mostrar Mesa**, confira se a opção Mostrar Mesa não está esmaecida (veja abaixo).
 
 **Apareceu um ícone do CommandH no meu Dock.**
-Isso é esperado no modo **Ocultar o app** sempre que houver um app visível ou nenhum. Ele some quando um segundo app fica visível. Se preferir nunca vê-lo, mude para **Mostrar Mesa**.
+Isso é esperado no modo **Ocultar o app** sempre que houver um app visível ou nenhum. Ele some quando um segundo app fica visível. Apps abertos em outra mesa, ou na mesa por trás de um app em tela cheia, contam como visíveis. Se preferir nunca vê-lo, mude para **Mostrar Mesa**.
 
 **Depois de ocultar tudo, clicar na Mesa trouxe de volta as janelas do Finder.**
 Esse é o comportamento normal do macOS: clicar na Mesa alterna para o Finder, e alternar para um app oculto mostra as janelas dele de novo. Os apps ocultos em que você não clicou continuam ocultos.
@@ -177,7 +177,7 @@ Todas elas acabam na mesma verificação interna do macOS, e essa verificação 
 
 Nenhum dos métodos precisa de permissão, e o CommandH nunca lê a sua tela nem o que você digita. O atalho global só existe enquanto um único app está visível no modo Mostrar Mesa, ou enquanto um app da sua lista está na frente.
 
-O app inteiro tem menos de 500 linhas de Swift em [`Sources/`](Sources).
+O app inteiro tem menos de 1.500 linhas de Swift em [`Sources/`](Sources).
 
 ## Desinstalação
 

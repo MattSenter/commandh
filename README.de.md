@@ -132,7 +132,7 @@ Solange das Fenster „CommandH-Einstellungen“ im Vordergrund ist:
 Stelle sicher, dass CommandH läuft (öffne es aus deinem Ordner „Programme“) und dass **Aktiviert** eingeschaltet ist. Wenn du **Schreibtisch anzeigen** verwendest, prüfe, ob die Option „Schreibtisch anzeigen“ nicht ausgegraut ist (siehe unten).
 
 **In meinem Dock ist ein CommandH-Symbol aufgetaucht.**
-Das ist im Modus **App ausblenden** so gewollt, solange eine oder keine App sichtbar ist. Es verschwindet, sobald eine zweite App sichtbar ist. Wenn du es nie sehen möchtest, wechsle zu **Schreibtisch anzeigen**.
+Das ist im Modus **App ausblenden** so gewollt, solange eine oder keine App sichtbar ist. Es verschwindet, sobald eine zweite App sichtbar ist. Apps, die auf einem anderen Schreibtisch oder hinter einer App im Vollbildmodus geöffnet sind, zählen als sichtbar. Wenn du es nie sehen möchtest, wechsle zu **Schreibtisch anzeigen**.
 
 **Nachdem ich alles ausgeblendet hatte, holte ein Klick auf den Schreibtisch Finder-Fenster zurück.**
 Das ist normales Verhalten von macOS: Ein Klick auf den Schreibtisch wechselt zum Finder, und der Wechsel zu einer ausgeblendeten App zeigt ihre Fenster wieder an. Ausgeblendete Apps, die du nicht angeklickt hast, bleiben ausgeblendet.
@@ -177,7 +177,7 @@ Alle landen bei derselben Prüfung in macOS, und diese Prüfung zählt nur **reg
 
 Keine der beiden Methoden braucht eine Berechtigung, und CommandH liest nie deinen Bildschirm oder deine Tastatureingaben. Der globale Kurzbefehl existiert nur, solange im Modus „Schreibtisch anzeigen“ eine App sichtbar ist oder solange eine App aus deiner Liste im Vordergrund ist.
 
-Die ganze App besteht aus weniger als 500 Zeilen Swift in [`Sources/`](Sources).
+Die ganze App besteht aus weniger als 1.500 Zeilen Swift in [`Sources/`](Sources).
 
 ## Deinstallieren
 
