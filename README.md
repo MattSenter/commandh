@@ -132,7 +132,7 @@ While the CommandH Preferences window is in front:
 Make sure CommandH is running (open it from your Applications folder) and that **Enabled** is on. If you use **Show Desktop**, check that the Show Desktop option isn't grayed out (see below).
 
 **A CommandH icon showed up in my Dock.**
-That's expected in **Hide the app** mode whenever one app or none is showing. It disappears once a second app is showing. If you'd rather never see it, switch to **Show Desktop**.
+That's expected in **Hide the app** mode whenever one app or none is showing. It disappears once a second app is showing. Apps open on another desktop, or on the desktop behind a full screen app, count as showing. If you'd rather never see it, switch to **Show Desktop**.
 
 **After hiding everything, clicking the desktop brought Finder windows back.**
 That's normal macOS behavior: clicking the desktop switches to Finder, and switching to a hidden app shows its windows again. Hidden apps you haven't clicked stay hidden.
@@ -177,7 +177,7 @@ All of these hand off to the same check inside macOS, and that check only counts
 
 Neither method needs any permission, and CommandH never reads your screen or your keystrokes. The global hotkey only exists while one app is showing in Show Desktop mode, or while an app on your list is in front.
 
-The whole app is under 500 lines of Swift in [`Sources/`](Sources).
+The whole app is under 1,500 lines of Swift in [`Sources/`](Sources).
 
 ## Uninstall
 

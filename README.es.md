@@ -132,7 +132,7 @@ Mientras la ventana Ajustes de CommandH está en primer plano:
 Comprueba que CommandH está en ejecución (ábrelo desde tu carpeta Aplicaciones) y que **Activado** está activado. Si usas **Mostrar escritorio**, comprueba que esa opción no esté atenuada (consulta más abajo).
 
 **Me ha aparecido un icono de CommandH en el Dock.**
-Es lo esperado en el modo **Ocultar la app** siempre que se ve una sola app o ninguna. Desaparece en cuanto se ve una segunda app. Si prefieres no verlo nunca, cambia a **Mostrar escritorio**.
+Es lo esperado en el modo **Ocultar la app** siempre que se ve una sola app o ninguna. Desaparece en cuanto se ve una segunda app. Las apps abiertas en otro escritorio, o en el escritorio detrás de una app a pantalla completa, cuentan como visibles. Si prefieres no verlo nunca, cambia a **Mostrar escritorio**.
 
 **En el modo Mostrar escritorio, sigo viendo los bordes de mis ventanas.**
 Así funciona Mostrar escritorio en macOS. Pulsa Cmd+H otra vez o haz clic en el borde de una ventana para que todo vuelva. Para ocultarlo todo por completo, usa **Ocultar la app**.
@@ -174,7 +174,7 @@ Todos estos métodos acaban en la misma comprobación interna de macOS, y esa co
 
 Ninguno de los dos métodos necesita permisos, y CommandH nunca lee tu pantalla ni tus pulsaciones de teclas. El atajo global solo existe mientras se ve una única app en el modo Mostrar escritorio, o mientras una app de tu lista está en primer plano.
 
-Toda la app ocupa menos de 500 líneas de Swift en [`Sources/`](Sources).
+Toda la app ocupa menos de 1500 líneas de Swift en [`Sources/`](Sources).
 
 ## Desinstalación
 

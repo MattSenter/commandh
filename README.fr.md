@@ -132,7 +132,7 @@ Quand la fenêtre Réglages de CommandH est au premier plan :
 Vérifiez que CommandH est ouvert (ouvrez-le depuis votre dossier Applications) et que le réglage **Activé** est actif. Si vous utilisez **Afficher le bureau**, vérifiez que cette option n’est pas grisée (voir plus bas).
 
 **Une icône CommandH est apparue dans mon Dock.**
-C’est normal en mode **Masquer l’app** chaque fois qu’une seule app ou aucune n’est affichée. Elle disparaît dès qu’une deuxième app est affichée. Si vous préférez ne jamais la voir, passez à **Afficher le bureau**.
+C’est normal en mode **Masquer l’app** chaque fois qu’une seule app ou aucune n’est affichée. Elle disparaît dès qu’une deuxième app est affichée. Les apps ouvertes sur un autre bureau, ou sur le bureau derrière une app en plein écran, comptent comme affichées. Si vous préférez ne jamais la voir, passez à **Afficher le bureau**.
 
 **Après avoir tout masqué, un clic sur le bureau a fait réapparaître des fenêtres du Finder.**
 C’est le comportement normal de macOS : cliquer sur le bureau active le Finder, et passer à une app masquée affiche de nouveau ses fenêtres. Les apps masquées sur lesquelles vous n’avez pas cliqué restent masquées.
@@ -177,7 +177,7 @@ Toutes ces méthodes aboutissent à la même vérification interne de macOS, et 
 
 Aucune des deux méthodes ne demande d’autorisation, et CommandH ne lit jamais votre écran ni vos frappes au clavier. Le raccourci global n’existe que lorsqu’une seule app est affichée en mode Afficher le bureau, ou lorsqu’une app de votre liste est au premier plan.
 
-Toute l’app tient en moins de 500 lignes de Swift, dans [`Sources/`](Sources).
+Toute l’app tient en moins de 1 500 lignes de Swift, dans [`Sources/`](Sources).
 
 ## Désinstallation
 
