@@ -7,7 +7,7 @@
 
   Do not translate: CommandH, Matt Senter, Senternet, Senternet LLC, other app
   names (Despacer, Rashguard, Weatherling, Burly, Comoji, Premail, Highwire,
-  StockCar, Orgabot, BeeReady, SeedMatrix), Claude Code, Codex, Reddit, Slack,
+  Orgabot, BeeReady, SeedMatrix), Claude Code, Codex, Reddit, Slack,
   :emoji:, Cmd+H, Cmd+Tab, or keyboard glyphs such as ⌘. Never use an em dash
   in a translation.
 
@@ -220,9 +220,6 @@
 
 /* One-line summary of Rashguard, a Chrome extension by the same developer. Keep Reddit exactly as written. */
 "Know before you post: your Reddit activity and a community’s rules, side by side." = "Sachez avant de publier : votre activité Reddit et les règles d’une communauté, côte à côte.";
-
-/* One-line summary of StockCar, another app by the same developer. Use mattsenter.com's translation of its tagline. */
-"A podcast of your portfolio, not the market." = "Un podcast de votre portefeuille, pas du marché.";
 
 /* One-line summary of Orgabot, another product by the same developer. Use mattsenter.com's translation of its tagline. */
 "Orchestrate the work, not just the agents." = "Orchestrer le travail, pas seulement les agents.";

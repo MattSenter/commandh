@@ -57,7 +57,7 @@ OPEN_SOURCE_COPY = re.compile(
 FORMAT = re.compile(r"%(?:\d+\$)?[@dDuUxXoOfeEgGcCsSpaAF%]")
 # Names that must survive translation untouched wherever the English has them.
 PROTECTED = ["CommandH", "Matt Senter", "Senternet", "Cmd+H", "Cmd+Tab", "Slack", ":emoji:",
-             "Despacer", "Rashguard", "Weatherling", "Burly", "Comoji", "Premail", "Highwire", "StockCar", "Orgabot",
+             "Despacer", "Rashguard", "Weatherling", "Burly", "Comoji", "Premail", "Highwire", "Orgabot",
              "BeeReady", "SeedMatrix", "Dock"]
 # Where Apple's own localization renames one of those: Simplified Chinese macOS
 # calls the Dock 程序坞.
